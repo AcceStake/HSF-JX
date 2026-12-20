@@ -17,8 +17,8 @@ The dataset covers typical crop phenological changes, including maize and winter
 
 ## File description
 
-- `s2_YYMMDD.tif`: Sentinel-2 MSI image with relatively high spatial resolution
-- `s3_YYMMDD.tif`: Sentinel-3 OLCI image with relatively coarse spatial resolution
+- `Sentinel-2/s2_YYMMDD.tif`: Sentinel-2 MSI image with relatively high spatial resolution
+- `Sentinel-3/s3_YYMMDD.tif`: Sentinel-3 OLCI image with relatively coarse spatial resolution
 - `YYMMDD`: Acquisition date; for example, `230716` represents 2023-07-16
 - Each date contains one `s2` file and one `s3` file with the same date code
 
@@ -49,7 +49,7 @@ The preprocessing described in the accompanying paper includes radiometric calib
 ```python
 import rasterio
 
-with rasterio.open("s2_230716.tif") as src:
+with rasterio.open("Sentinel-2/s2_230716.tif") as src:
     image = src.read()       # shape: (4, 1000, 1200)
     profile = src.profile    # CRS, transform, dtype, etc.
 ```

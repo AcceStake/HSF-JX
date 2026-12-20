@@ -2,6 +2,12 @@
 
 HSF-JX is a benchmark dataset for spatiotemporal fusion (STF) of agricultural remote-sensing imagery in high-standard farmland (HSF) scenarios. It was constructed from Sentinel-2 MSI and Sentinel-3 OLCI imagery acquired over Jingxian County, Hebei Province, China.
 
+## Dataset overview
+
+![HSF-JX study area and temporal image overview](figures/HSF-JX_overview.png)
+
+The figure shows the study area in Jingxian County and representative coarse and fine images across the acquisition period.
+
 ## Overview
 
 - **Study area:** Southern Jingxian County, Hebei Province, China
